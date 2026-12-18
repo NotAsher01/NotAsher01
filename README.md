@@ -55,9 +55,9 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NotAsher01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotAsher01&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br>
 
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/NotAsher01">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -87,6 +87,6 @@
 
 ### ⭐ Thanks for visiting my profile!
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=8B5CF6&style=flat-square&label=Profile+Views"/>
+<img src="https://komarev.com/ghpvc/?username=NotAsher01&color=8B5CF6&style=flat-square&label=Profile+Views"/>
 
 </div>
