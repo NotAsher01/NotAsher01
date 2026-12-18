@@ -27,7 +27,7 @@ new skills to build useful projects.
 
 ### 🌐 Find me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@NotAsher01](https://github.com/NotAsher01)
 
 ---
 
